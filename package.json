@@ -1,0 +1,26 @@
+{
+  "name": "microservices-based-e-commerce-order-processing",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shoaib20455/Microservices-based-E-Commerce-Order-Processing.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Shoaib20455/Microservices-based-E-Commerce-Order-Processing/issues"
+  },
+  "homepage": "https://github.com/Shoaib20455/Microservices-based-E-Commerce-Order-Processing#readme",
+  "dependencies": {
+    "@grpc/grpc-js": "^1.14.4",
+    "@grpc/proto-loader": "^0.8.1",
+    "express": "^5.2.1"
+  }
+}

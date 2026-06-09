@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+package ecommerce.payment;
+
+// Service define ho rahi hai jo Actions handle kare gi
+service PaymentService {
+  rpc ProcessPayment (PaymentRequest) returns (PaymentResponse);
+}
+
+// Data jo Client (Order) se Server (Payment) ko jaye ga
+message PaymentRequest {
+  string order_id = 1; // Official guide: use snake_case for field names in proto
+  double amount = 2;
+  string currency = 3;
+}
+
+// Data jo Server wapas bheeje ga
+message PaymentResponse {
+  string status = 1;
+  string transaction_id = 2;
+}
